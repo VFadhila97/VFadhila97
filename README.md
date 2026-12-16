@@ -1,111 +1,46 @@
-<div align="center">
+## Delivery pipeline
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  ST. PAVLOV FOUNDATION · ARCHIVE DIVISION                 RECORD NO. 1999
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+<p align="center"><a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=vfadhila97"><img src="https://www.gitskins.com/api/section/hero?username=vfadhila97&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F334410505%3Fu%3D832a4220998b6da1ef44d054dd04799a10e5ce54%26v%3D4" alt="vfadhila97 hero visual" /></a></p>
 
-Varrel Aulya Fadhila
+**Varrel Aulya Fadhila** · Frontend or full-stack engineer
 
-Information Systems Undergraduate · Software & Database Architect
+## Operating principles
 
-  
+<pre><code>ROLE        = Frontend or full-stack engineer
+LOCATION    = remote
+PUBLIC_REPOS = 5
+COMMUNITY   = 0 followers</code></pre>
 
-"The Storm may rearrange the centuries, yet well-structured systems and clean records endure across every era."
+Hanya mahasiswa IT magang
 
-</div>
+## Uptime in motion
 
-📜 Dossier & Chronicle
+<p align="center"><img src="https://www.gitskins.com/api/section/heatmap?username=vfadhila97&amp;theme=github-dark" alt="vfadhila97 contribution activity" /></p>
 
-Mahasiswa Sistem Informasi yang berfokus pada pengembangan aplikasi web dan desktop, arsitektur basis data relasional, serta pemodelan proses bisnis dan sistem perangkat lunak. Mengutamakan struktur kode yang teratur, integritas data, dan dokumentasi yang mudah ditelusuri.
+## Service signals
 
-Fokus Utama: Pengembangan aplikasi berbasis transaksi, sistem manajemen inventaris, dan aplikasi desktop berarsitektur modular (MVC).
+<p align="center"><img src="https://www.gitskins.com/api/section/stats?username=vfadhila97&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F334410505%3Fu%3D832a4220998b6da1ef44d054dd04799a10e5ce54%26v%3D4" alt="vfadhila97 stats visual" /></p>
 
-Prinsip Kerja: Clean structure, konsistensi skema data, serta antarmuka yang bersih dan fungsional.
+<p><code>12 contributions</code> · <code>1 day streak</code></p>
 
-Saat Ini: Menyempurnakan perancangan basis data relasional, alur kolaborasi Git, dan prototipe antarmuka sistem.
+## Infrastructure shipped
 
-🧭 Arcanum Instruments
+- **[VFadhila97](https://github.com/VFadhila97/VFadhila97)** — Featured public work · ⭐ 0
+- **[sistem_basis_data_kopinara-main](https://github.com/VFadhila97/sistem_basis_data_kopinara-main)** — Featured public work · ⭐ 0
+- **[silaundry-desktop-app](https://github.com/VFadhila97/silaundry-desktop-app)** — SiLaundry adalah aplikasi desktop berbasis Python (tkinter) yang dirancang untuk mengelola operasional transaksi harian pada usaha laundry kiloan secara terstruktur. · ⭐ 0
+- **[AsetKita](https://github.com/VFadhila97/AsetKita)** — AsetKita adalah aplikasi sederhana berbasis Java untuk mengelola data aset UMKM. Program ini menerapkan konsep Pemrograman Berorientasi Objek (PBO), meliputi Class dan Object, Encapsulation, Inheritance, serta Scanner dan Control Flow. · ⭐ 0
+- **[proyek-daftar-film](https://github.com/VFadhila97/proyek-daftar-film)** — Proyek UTS praktikum Python untuk mengelola daftar film yang ingin, pernah atau sudah ditonton · ⭐ 0
 
-Kategori
+## Platform toolkit
 
-Teknologi & Perangkat
+<p><code>vfadhila97@github:~$ toolbox --list</code></p>
 
-Languages
+<p align="center"><img src="https://www.gitskins.com/api/section/stack?username=vfadhila97&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F334410505%3Fu%3D832a4220998b6da1ef44d054dd04799a10e5ce54%26v%3D4" alt="vfadhila97 stack visual" /></p>
 
-     
+## Keep it moving
 
-Frameworks
+<p align="center"><img src="https://www.gitskins.com/api/section/social?username=vfadhila97&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F334410505%3Fu%3D832a4220998b6da1ef44d054dd04799a10e5ce54%26v%3D4" alt="vfadhila97 social visual" /></p>
 
-   
+<a href="https://github.com/vfadhila97">GitHub</a>
 
-Data & Build
-
- 
-
-Modeling & UI
-
-  
-
-Workspace
-
-  
-
-🗂️ Selected Case Files
-
-Berkas
-
-Deskripsi Singkat
-
-Stack
-
-01 · KopiNara POS
-
-Sistem kasir dan inventaris berbasis resep untuk UMKM kedai kopi dengan skema 3NF, views, triggers, stored procedures, dan transaksi ACID.
-
-Python Flask MySQL Bootstrap
-
-02 · AsetKitaGUI
-
-Aplikasi desktop manajemen aset dan inventaris UMKM berbasis arsitektur MVC dengan persistensi data CSV dan operasi CRUD penuh.
-
-Java JavaFX Maven
-
-03 · SiLaundry
-
-Aplikasi desktop operasional laundry dengan struktur modul terpisah, penyimpanan berkas terstruktur, dan pengujian unit (unittest).
-
-Python Tkinter unittest
-
-04 · SajiKita
-
-Analisis kebutuhan sistem, pemodelan diagram UML (Use Case, Activity, Sequence, Class), penyusunan wireframe, dan prototipe UI.
-
-draw.io Figma
-
-📊 Observatory Telemetry
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=VFadhila97&show_icons=true&title_color=E6D5B8&icon_color=C89D54&text_color=D4C5B0&bg_color=1E1916&border_color=5E4634" alt="GitHub Stats" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VFadhila97&layout=compact&title_color=E6D5B8&text_color=D4C5B0&bg_color=1E1916&border_color=5E4634" alt="Top Languages" />
-
-<br>
-
-<img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=VFadhila97&bg_color=1E1916&color=E6D5B8&line=C89D54&point=E6D5B8&area=true&border_color=5E4634" alt="Contribution Graph" />
-
-</div>
-
-<details> <summary><b>🕰️ Extended Field Notes</b> <i>(Klik untuk melihat catatan teknis)</i></summary> <br>
-
-Database & Data Integrity: Perancangan ERD, normalisasi tabel relasional, otomatisasi pembaruan stok lewat database triggers, serta validasi integritas referensial.
-
-System & Business Process Modeling: Pemetaan proses bisnis as-is dan to-be menggunakan BPMN 2.0 serta perancangan diagram alur sistem dengan UML.
-
-Network Fundamentals: Konfigurasi topologi jaringan dasar, VLAN, routing dinamis (OSPF), NAT, ACL, serta layanan DHCP dan akses jarak jauh.
-
-</details>
-
-<div align="center">
-
-<sub><i>"Every commit is a footnote in the timeline."</i> · Cataloged by <b>Varrel Aulya Fadhila</b> (<code>VFadhila97</code>)</sub>
-
-</div>
+<p align="center"><sub>Varrel Aulya Fadhila · DevOps profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=vfadhila97">GitSkins</a></sub></p>
